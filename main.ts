@@ -1,13 +1,13 @@
-// The Funniest Thing Your Washing Machine Would Say — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// The washing machine finally says what it has been thinking for years.
+// Your socks have not been lost. They have been relocated, dimensionally.
+// And the dryer has been taking the blame the whole time.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE =
-  `You call this a load? I spin for an hour and you still leave a sock behind. I am not a magician — I am an appliance, and I am tired.`;
+const speaker = {
+  who: "washing machine",
+  says: "I've been spinning your socks into another dimension for years, and honestly, by now I'm just impressed you still blame the dryer.",
+};
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+writeFileSync("/output/entry.txt", speaker.says, "utf8");
+console.log(speaker.says);
