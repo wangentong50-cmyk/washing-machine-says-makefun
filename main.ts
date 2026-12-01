@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `You call this a load? I spin for an hour and you still leave a sock behind. I am not a magician, I am an appliance.`;
+  `You call this a load? I spin for an hour and you still leave a sock behind. I am not a magician — I am an appliance, and I am tired.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
